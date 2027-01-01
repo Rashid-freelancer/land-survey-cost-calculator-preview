@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-PtdI6/36DhPdMEgjNWV5ExIEqFovVcjUHPeOyApfBhs='; style-src 'sha256-A/pwiXZ0Ya65j2bS9OXo/ZPz2sHBEamoPTL/r8CTHc4='; img-src 'self'; manifest-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'; require-trusted-types-for 'script'; trusted-types lsc">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Land Survey Cost Calculator: Ranges by Type and Size</title>
+<meta name="description" content="Land survey cost calculator with dated published ranges by survey type, parcel size figures for boundary surveys, and a quote checklist.">
+<link rel="canonical" href="https://rashid-freelancer.github.io/land-survey-cost-calculator-preview/">
+<meta property="og:title" content="Land Survey Cost Calculator: Ranges by Type and Size">
+<meta property="og:description" content="Land survey cost calculator with dated published ranges by survey type, parcel size figures for boundary surveys, and a quote checklist.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Land Survey Cost Calculator">
+<meta property="og:url" content="https://rashid-freelancer.github.io/land-survey-cost-calculator-preview/">
+<meta property="og:image" content="https://rashid-freelancer.github.io/land-survey-cost-calculator-preview/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Land Survey Cost Calculator">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Land Survey Cost Calculator: Ranges by Type and Size">
+<meta name="twitter:description" content="Land survey cost calculator with dated published ranges by survey type, parcel size figures for boundary surveys, and a quote checklist.">
+<meta name="twitter:image" content="https://rashid-freelancer.github.io/land-survey-cost-calculator-preview/assets/og-image.png">
+<meta name="theme-color" content="#14263a">
+<link rel="icon" href="/land-survey-cost-calculator-preview/favicon.ico" sizes="32x32">
+<link rel="icon" href="/land-survey-cost-calculator-preview/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/land-survey-cost-calculator-preview/assets/icon-180.png">
+<link rel="manifest" href="/land-survey-cost-calculator-preview/site.webmanifest">
+<style>:root{--ink:#14263a;--muted:#4a5a6b;--paper:#fff;--sheet:#eef2f5;--line:#c5d0da;--field:#5f7284;--blue:#0b4f8a;--flag:#b4430a;--flag-lit:#ff7a2f;--err:#a3141b;--r:4px}*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-padding-top:12px}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;overflow-wrap:break-word}.wrap{max-width:1080px;margin:0 auto;padding:0 16px}main{display:block;padding-top:4px;padding-bottom:56px}main>*{max-width:44rem}main>#calc-app,main>#compare{max-width:none}h1,h2,h3,h4{line-height:1.2;letter-spacing:-.01em;text-wrap:balance}h1{font-size:clamp(1.65rem,1.3rem + 1.6vw,2.5rem);font-weight:800;margin:.35em 0 .3em}h2{font-size:1.4rem;margin:2.2em 0 .6em;padding-top:.7em;border-top:2px solid var(--ink)}h3{font-size:1.15rem;margin:1.5em 0 .45em}h4{margin:0 0 6px;font-size:1rem}a{color:var(--blue);text-underline-offset:3px}:focus-visible{outline:3px solid var(--flag);outline-offset:2px}main:focus{outline:none}.skip{position:absolute;left:8px;top:-80px;background:#fff;padding:10px 14px;border:2px solid var(--flag);z-index:20;min-height:44px}.skip:focus{top:8px}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}[hidden]{display:none!important}header.site{background:var(--ink);color:#fff}header.site :focus-visible,footer.site :focus-visible{outline-color:var(--flag-lit)}header.site .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;column-gap:12px;padding-top:6px;padding-bottom:6px}.brand{display:inline-flex;flex:1 1 0;min-width:0;align-items:center;gap:10px;min-height:44px;font-weight:700;line-height:1.2;text-decoration:none;color:#fff}.brand img{width:28px;height:28px;flex:none;border:1px solid #ffffff55;border-radius:var(--r)}.menu-btn{display:none;color:#fff;background:transparent;border-color:#ffffff80}#site-nav{flex-basis:100%}#site-nav ul{display:flex;flex-wrap:wrap;gap:0 2px;list-style:none;margin:0;padding:0}#site-nav a{display:inline-flex;align-items:center;min-height:44px;min-width:44px;padding:0 10px;color:#e4ecf3;text-decoration:none;border-bottom:3px solid transparent}#site-nav a:hover{color:#fff;text-decoration:underline}#site-nav a[aria-current=page]{color:#fff;border-bottom-color:var(--flag-lit);font-weight:700}@media(max-width:899px){html.js .menu-btn{display:inline-flex}html.js #site-nav{display:none}html.js #site-nav.open{display:block;border-top:1px solid #ffffff33;margin-top:6px}#site-nav ul{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}}.crumbs ol{list-style:none;padding:0;margin:0;font-size:.9rem;color:var(--muted);line-height:1.4}.crumbs li{display:inline}.crumbs li+li:before{content:"/";margin:0 8px}.crumbs a{display:inline-flex;align-items:center;min-height:44px;min-width:44px}.byline{color:var(--muted);font-size:.875rem;line-height:1.45;margin:0 0 12px}.promise{font-size:1.05rem;margin:0 0 14px;color:var(--muted)}.related{font-size:.95rem}.toc{background:var(--sheet);border-left:4px solid var(--ink);padding:4px 14px;margin:18px 0}.toc ul{list-style:none;margin:0;padding:0}.toc a{display:flex;align-items:center;min-height:44px}summary{min-height:44px;padding:10px 0;font-weight:650;cursor:pointer}.count{color:var(--flag);font-weight:700}.table-scroll{overflow-x:auto;margin:14px 0 18px;border:1px solid var(--line);border-top:3px solid var(--ink);background:linear-gradient(90deg,#fff 30%,#fff0) left/40px 100% no-repeat local,linear-gradient(270deg,#fff 30%,#fff0) right/40px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,#14263a40,#0000) left/14px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,#14263a40,#0000) right/14px 100% no-repeat scroll}table{border-collapse:collapse;width:100%;font-size:.95rem;font-variant-numeric:tabular-nums;line-height:1.45}.c4 table{min-width:520px}.c5 table{min-width:700px}th,td{border-bottom:1px solid var(--line);padding:10px;text-align:left;vertical-align:top;overflow-wrap:normal}thead th{background:var(--sheet);font-size:.875rem}.c4 :is(th,td):first-child,.c5 :is(th,td):first-child{position:sticky;left:0;max-width:42vw;border-right:1px solid var(--line)}.c4 td:first-child,.c5 td:first-child{background:#fff;font-weight:600}tr:last-child td{border-bottom:0}.scroll-hint{font-size:.875rem;color:var(--muted);margin:10px 0 -8px}footer.site{background:var(--ink);color:#dbe5ee;padding:24px 0 36px;font-size:.95rem}footer.site ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:0 16px}footer.site a{display:inline-flex;align-items:center;min-height:44px;min-width:44px;color:#fff}footer.site h2{font-size:1rem;margin:14px 0 4px;padding:0;border:0;color:#fff}footer.site p{max-width:44rem}fieldset{border:0;padding:0;margin:0 0 14px;min-width:0}legend,.lbl{font-weight:650;display:block;margin-bottom:4px;padding:0}.lbl{margin-top:12px}.lbl.first{margin-top:0}input[type=text],input[type=date],select,textarea{font:inherit;width:100%;min-height:48px;padding:10px;border:1.5px solid var(--field);border-radius:var(--r);background:#fff;color:var(--ink)}#size,#low,#high{font-size:1.25rem;font-weight:700;font-variant-numeric:tabular-nums}textarea{font-size:1rem;line-height:1.5;background:var(--sheet)}[aria-invalid=true]{border:2px solid var(--err)!important}.err{color:var(--err);font-weight:650;margin:4px 0}.err:empty{margin:0}.warn{border-left:4px solid var(--flag);background:#fdf0e8;padding:10px 12px;margin:8px 0;font-weight:650}.reason,.hint{color:var(--muted);font-size:.9rem;margin:4px 0}.reason:empty,.hint:empty{margin:0}.choice{display:flex;align-items:center;gap:10px;min-height:44px;min-width:44px;cursor:pointer}.choice input{width:22px;height:22px;flex:none;accent-color:var(--blue)}input:disabled+span{color:var(--muted);text-decoration:line-through}.choices{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:0 12px}.sizerow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:end}.seg{display:flex;margin:0}.seg legend{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.seg label{display:flex;position:relative;cursor:pointer}.seg input{position:absolute;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}.seg span{display:flex;align-items:center;justify-content:center;min-height:48px;min-width:64px;padding:0 10px;border:1.5px solid var(--field);font-weight:600}.seg label+label span{border-left:0;border-radius:0 var(--r) var(--r) 0}.seg label:first-of-type span{border-radius:var(--r) 0 0 var(--r)}.seg input:checked+span{background:var(--ink);border-color:var(--ink);color:#fff}.seg input:focus-visible+span{outline:3px solid var(--flag);outline-offset:2px}button,.btn{font:inherit;font-weight:650;display:inline-flex;align-items:center;justify-content:center;min-height:46px;min-width:44px;padding:8px 16px;border:1.5px solid var(--blue);border-radius:var(--r);background:#fff;color:var(--blue);cursor:pointer;text-decoration:none;touch-action:manipulation}button.primary,.btn.primary{background:var(--blue);color:#fff}button.quiet{border-color:var(--field);color:var(--ink)}button.menu-btn{background:transparent;color:#fff;border-color:#ffffff80}button:disabled{border-color:var(--field);color:var(--muted);background:var(--sheet);cursor:not-allowed}.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}.row:empty{margin:0}.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;align-items:start}.undo{display:inline-flex;align-items:center;gap:8px;color:var(--muted)}#calc-app,#compare{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;margin:12px 0}@media(min-width:960px){#calc-app{grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:start;gap:28px}#readout{display:none}#readout:has([data-sample]){display:none}}html:not(.js) #calc-app,html:not(.js) #compare,html:not(.js) #sticky,html:not(.js) .js-only{display:none!important}.panel{border:1px solid var(--line);border-top:4px solid var(--ink);padding:16px;min-width:0;background:#fff}#results{background:var(--sheet);min-height:560px}#results>h3{margin-top:0}.flag{color:var(--flag);white-space:nowrap}.readout{background:var(--sheet);border-left:4px solid var(--flag);padding:10px 12px;margin:12px 0;min-height:132px}.readout p{margin:0 0 4px}.ro-head{font-weight:700;margin:0 0 6px}.ro-line{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-variant-numeric:tabular-nums}.ro-line strong{font-size:1.2rem}.ro-more{display:inline-flex;align-items:center;min-height:44px}.savebar{border-top:1px solid var(--line);margin-top:10px;padding-top:6px}.savebar .choice{font-size:.95rem}.echo:empty{display:none}.next{border-top:2px solid var(--ink);margin:16px 0;padding-top:12px}.row.minor button{font-weight:600;font-size:.925rem;border-color:var(--line);padding:8px 12px}.card{background:#fff;border:1px solid var(--line);padding:12px 14px;margin:10px 0}.card p{margin:6px 0}.card h3,.card h4{font-size:1rem;margin:0}.card :is(h3,h4) a{display:inline-flex;align-items:center;min-height:44px;min-width:44px}.big{font-size:1.75rem;line-height:1.15;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums;margin:0!important}.dim{display:block;width:100%;overflow:visible;margin:8px 0}.dim .base{fill:var(--line)}.dim .span{fill:var(--blue);opacity:.35}.dim .tick{fill:var(--blue)}.dim .tick.end{transform:translate(-3px)}.tool{margin:18px 0}.tool h2{margin-top:0;padding:0;border:0}.tool h3{margin-top:1.1em}.tool .card h3{margin:0}.tool .out{background:var(--sheet);padding:12px;margin:12px 0;min-height:120px}.tool .out .ro-head{margin:0}#alta-tool .out{margin-top:0}.picker ul{list-style:none;padding:0;margin:0}.picker li a{display:flex;align-items:center;min-height:52px;border-top:1px solid var(--line);font-weight:600}.banner{border:2px dashed var(--flag);padding:8px 12px;font-weight:600;margin:0 0 10px}.cols{display:grid;gap:12px}@media(min-width:720px){.cols{grid-template-columns:repeat(3,minmax(0,1fr))}}dl{margin:8px 0}dt{font-weight:600;margin-top:8px}dd{margin:0}#compare{margin-top:0}#compare>*{min-width:0;margin-bottom:0}#compare textarea{max-width:44rem}#sticky{position:fixed;left:0;right:0;bottom:0;background:var(--ink);color:#fff;border-top:3px solid var(--flag-lit);padding:6px 12px;display:flex;gap:10px;justify-content:space-between;align-items:center;font-size:.875rem;z-index:5}#sticky a{display:inline-flex;align-items:center;min-height:44px;min-width:88px;font-weight:700;color:#fff}@media(min-width:960px){#sticky{display:none!important}}@media(max-width:959px){html{scroll-padding-bottom:110px}body.has-sticky{padding-bottom:110px}}@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}#printout{display:none}@media print{body.print-summary>*{display:none!important}body.print-summary>#printout{display:block!important;color:#000;font-size:11pt}#printout pre{white-space:pre-wrap;font:inherit}header.site,footer.site,.skip,.toc,.crumbs,#sticky,.scroll-hint{display:none!important}.table-scroll{overflow:visible;background:none}.table-scroll table{min-width:0}}@media(max-width:599px){.crumbs li:last-child{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.next .row .primary,.next .row .btn{flex:1 1 100%}.row.minor{display:grid;grid-template-columns:1fr 1fr}}#alta-tool #tool-out:empty{min-height:100vh}@media(max-width:420px){#inputs .sizerow{grid-template-columns:minmax(0,1fr)}#inputs .seg{justify-self:start}}</style>
+<script>document.documentElement.className='js'</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://rashid-freelancer.github.io/land-survey-cost-calculator-preview/#website", "name": "Land Survey Cost Calculator", "url": "https://rashid-freelancer.github.io/land-survey-cost-calculator-preview/", "inLanguage": "en-US", "publisher": {"@id": "https://rashid-freelancer.github.io/land-survey-cost-calculator-preview/#author"}}, {"@type": "WebPage", "@id": "https://rashid-freelancer.github.io/land-survey-cost-calculator-preview/#webpage", "url": "https://rashid-freelancer.github.io/land-survey-cost-calculator-preview/", "name": "Land Survey Cost Calculator", "description": "Land survey cost calculator with dated published ranges by survey type, parcel size figures for boundary surveys, and a quote checklist.", "isPartOf": {"@id": "https://rashid-freelancer.github.io/land-survey-cost-calculator-preview/#website"}, "author": {"@id": "https://rashid-freelancer.github.io/land-survey-cost-calculator-preview/#author"}, "inLanguage": "en-US"}, {"@type": "Person", "@id": "https://rashid-freelancer.github.io/land-survey-cost-calculator-preview/#author", "name": "Rachel Donovan", "url": "https://rashid-freelancer.github.io/land-survey-cost-calculator-preview/about/"}, {"@type": "WebApplication", "name": "Land Survey Cost Calculator", "url": "https://rashid-freelancer.github.io/land-survey-cost-calculator-preview/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "browserRequirements": "Requires JavaScript"}]}</script>
+<script defer src="/land-survey-cost-calculator-preview/static/data.30d95ade63.js"></script>
+<script defer src="/land-survey-cost-calculator-preview/static/engine.0d6c5c4836.js"></script>
+<script defer src="/land-survey-cost-calculator-preview/static/common.3b0cf40785.js"></script>
+<script defer src="/land-survey-cost-calculator-preview/static/home.6b9316680a.js"></script>
+<meta name="robots" content="noindex,nofollow,noarchive"></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="/land-survey-cost-calculator-preview/"><img src="/land-survey-cost-calculator-preview/favicon.svg" alt="" width="28" height="28">Land Survey Cost Calculator</a>
+<button type="button" class="menu-btn" aria-expanded="false" aria-controls="site-nav">Menu</button>
+<nav id="site-nav" aria-label="Main"><ul><li><a href="/land-survey-cost-calculator-preview/" aria-current="page">Calculator</a></li><li><a href="/land-survey-cost-calculator-preview/boundary-survey-cost/">Boundary cost</a></li><li><a href="/land-survey-cost-calculator-preview/alta-survey-cost/">ALTA cost</a></li><li><a href="/land-survey-cost-calculator-preview/topographic-survey-cost/">Topographic cost</a></li><li><a href="/land-survey-cost-calculator-preview/cost-per-acre/">Cost per acre</a></li><li><a href="/land-survey-cost-calculator-preview/types-of-land-surveys/">Survey types</a></li><li><a href="/land-survey-cost-calculator-preview/how-to-hire-a-surveyor/">Hiring</a></li><li><a href="/land-survey-cost-calculator-preview/survey-quote-checklist/">Quote checklist</a></li></ul></nav>
+</div></header>
+<main class="wrap" id="main" tabindex="-1">
+<h1 id="land-survey-cost-calculator">Land Survey Cost Calculator</h1><p class="promise">Dated, sourced price ranges by survey type and parcel size. No sign-up.</p><h2 id="calculator" class="sr">Estimate your survey cost</h2><noscript><div class="banner">The calculator needs JavaScript. The published ranges are in <a href="#cost-ranges">the tables below</a>. Official sources: <a rel="noopener" href="https://cdn.ymaws.com/nsps.us.com/resource/resmgr/alta_standards/2026_OFFICIAL_FINAL_PDF_ALTA.pdf">2026 ALTA/NSPS standards</a>, <a rel="noopener" href="https://www.fema.gov/sites/default/files/documents/fema_floodplain_elevation-certificate-faq_2023.pdf">FEMA Elevation Certificate FAQ</a>, <a rel="noopener" href="https://ncees.org/boards">NCEES licensing board directory</a>.</div></noscript><div id="calc-app">
+<div class="panel" id="inputs">
+<label class="lbl first" for="type">Survey type</label><select id="type" aria-describedby="err-type type-info fit-warn"></select><p class="err" id="err-type"></p>
+<p class="hint" id="type-info"></p>
+<p class="warn" id="fit-warn" hidden></p>
+<details id="helper-box"><summary>Not sure which survey? Pick your job</summary>
+<fieldset id="helper"><legend>What do you need it for? (optional)</legend><div id="jobs"></div><div id="job-note" class="hint"></div><div id="job-use" class="row"></div></fieldset>
+<p class="hint"><a href="#which-survey">Read the survey type guide</a></p></details>
+<div class="sizerow">
+<div><label class="lbl" for="size">Parcel size</label><input type="text" maxlength="40" spellcheck="false" id="size" inputmode="decimal" autocomplete="off" enterkeyhint="done" aria-describedby="err-size size-info"></div>
+<fieldset class="seg"><legend>Size unit</legend><label><input type="radio" name="unit" value="ac" checked><span>Acres</span></label><label><input type="radio" name="unit" value="sqft"><span>Square feet</span></label></fieldset>
+</div>
+<p class="err" id="err-size"></p><p class="hint" id="size-info">1 acre = 43,560 square feet.</p>
+<div id="readout" class="readout"></div>
+<details><summary>Rectangular lot? Enter the sides in feet</summary><div class="two"><div><label class="lbl" for="len">Length (feet)</label><input type="text" autocomplete="off" maxlength="40" spellcheck="false" id="len" inputmode="decimal" aria-describedby="err-sides"></div><div><label class="lbl" for="wid">Width (feet)</label><input type="text" autocomplete="off" maxlength="40" spellcheck="false" id="wid" inputmode="decimal" aria-describedby="err-sides"></div></div><p class="err" id="err-sides"></p></details>
+<details id="optional"><summary>Add parcel details for your quote request <span id="opt-count" class="count"></span></summary>
+<p class="hint">Optional. These do not change the published ranges.</p>
+<div id="selects-a"></div>
+<fieldset id="g-access"><legend>Access</legend></fieldset>
+<div id="selects-b"></div>
+<label class="lbl" for="ct">Corners on the parcel (count)</label><input type="text" autocomplete="off" maxlength="40" spellcheck="false" id="ct" inputmode="numeric" aria-describedby="err-ct"><p class="err" id="err-ct"></p>
+<label class="lbl" for="cm">Missing or unknown corners (count)</label><input type="text" autocomplete="off" maxlength="40" spellcheck="false" id="cm" inputmode="numeric" aria-describedby="err-cm"><p class="err" id="err-cm"></p>
+<label class="lbl" for="cs">Corners to set or reset (count)</label><input type="text" autocomplete="off" maxlength="40" spellcheck="false" id="cs" inputmode="numeric" aria-describedby="err-cs r-cs"><p class="reason" id="r-cs"></p><p class="err" id="err-cs"></p>
+<fieldset id="g-improve"><legend>Improvements on the parcel</legend></fieldset>
+<fieldset id="g-deliver"><legend>Deliverables</legend></fieldset>
+<details id="tablea-box"><summary>ALTA/NSPS 2026 Table A items</summary><fieldset id="g-tableA" aria-describedby="r-tableA"><legend class="sr">Table A items</legend></fieldset></details>
+<p class="reason" id="r-tableA"></p>
+<fieldset id="g-urgency"><legend>Timing</legend></fieldset>
+<div id="date-wrap" hidden><label class="lbl" for="deadline">Date needed</label><input type="date" id="deadline" aria-describedby="err-deadline"><p class="err" id="err-deadline"></p></div>
+</details>
+<div class="savebar">
+<label class="choice"><input type="checkbox" id="remember"><span>Remember my entries on this device (off unless you tick it)</span></label>
+<button type="button" class="quiet" id="clear">Clear all</button>
+<div id="confirm" class="banner" hidden><span>Clear everything on this device?</span> <button type="button" id="cancel-clear">Cancel</button> <button type="button" id="do-clear">Clear</button></div>
+</div>
+</div>
+<section class="panel" id="results" aria-labelledby="results-h" tabindex="-1">
+<h3 id="results-h">Published ranges, <span class="flag">not a quote</span></h3>
+<div id="sample-banner" class="banner" hidden>Sample, not your parcel. Copy, print, share and remember are off. <button type="button" id="clear-sample">Clear sample</button></div>
+<p id="restored" class="hint" hidden></p>
+<div id="start"><p>Choose a survey type and enter your parcel size. Published ranges appear here as you go.</p><button type="button" id="sample">Show a sample parcel</button></div>
+<p id="echo" class="echo"></p>
+<p class="warn" id="fit-result" hidden></p>
+<div id="state-msg"></div>
+<h4 id="conflict-h" hidden>Published sources differ</h4>
+<div id="cards"></div>
+<p class="hint" id="scale-note" hidden></p>
+<p id="conflict" hidden></p>
+<div class="next js-only" id="next">
+<h4>Next: send every surveyor the same request</h4>
+<div class="row"><button type="button" class="primary" id="copy-list">Copy quote checklist</button><a class="btn" id="see-list" href="#quote-request">See the checklist</a></div>
+<div class="row minor"><button type="button" id="copy-summary">Copy estimate summary</button><button type="button" id="share">Copy share link</button><button type="button" id="print">Print or save as PDF</button><button type="button" id="add-cmp">Add to comparison</button></div>
+<div id="manual-wrap" hidden><label class="lbl" for="manual">Copying was blocked. Select and copy this text.</label><textarea id="manual" rows="6" readonly></textarea></div>
+</div>
+<div id="extra"></div>
+<div id="quote-wrap" hidden><label class="lbl" for="quote">Already have a quote? Enter it in dollars (optional, never saved)</label><input type="text" autocomplete="off" maxlength="40" spellcheck="false" id="quote" inputmode="decimal" aria-describedby="err-quote quote-out"><p class="err" id="err-quote"></p><div id="quote-out"></div></div>
+<div id="unpriced"></div>
+<details class="howread"><summary>About the per acre figures</summary><p class="hint">Per acre figures, where shown, are derived by dividing a published total by your acreage. Surveyors do not price by the acre alone. Cost per acre tends to fall as parcels grow because records research, corners and crew travel do not scale with area.</p></details>
+<p>Prices vary by state, region and site. No regional adjustment is applied.</p>
+<p><strong>Get a written quote from a surveyor licensed in the property's state.</strong></p>
+<div id="standards" class="hint"></div>
+<p class="hint">General information only. Not a quote and not surveying, legal or title advice. Only a surveyor licensed in the property's state can perform a land survey, set or certify corners, or seal a plat. <a href="/land-survey-cost-calculator-preview/disclaimer/">Disclaimer</a></p>
+<p class="hint">Published figures last checked: [PRICES CHECKED DATE]. <a href="/land-survey-cost-calculator-preview/methodology/">Methodology</a> · <a href="/land-survey-cost-calculator-preview/sources/">Sources</a> · <a href="https://ncees.org/boards" rel="noopener" target="_blank">Find your state licensing board (NCEES directory)</a></p>
+</section>
+</div>
+<p class="hint">Built and maintained by <a href="/land-survey-cost-calculator-preview/about/">Rachel Donovan</a>, author and owner. Not a licensed surveyor.</p>
+<div id="compare" class="js-only">
+<h3 id="quote-request" tabindex="-1">Quote request checklist</h3>
+<label class="sr" for="checklist">Quote request checklist text</label><textarea id="checklist" rows="12" readonly></textarea>
+<section id="cmp-section" hidden><h3 id="cmp-h" tabindex="-1">Comparison (up to 3)</h3><div class="cols" id="cmp"></div><div class="cols" id="cmp-out"></div></section>
+</div>
+<div id="live" class="sr" aria-live="polite"></div>
+
+<p><strong>How much does it cost to survey land?</strong> For a basic boundary survey, HomeGuide (dated January 6, 2026) publishes $300 to $900 for up to half an acre and $500 to $1,000 for 1 acre, while Angi gives $1,200 to $5,500 for boundary work with no parcel size stated. These are third-party planning ranges, checked [PRICES CHECKED DATE], not quotes.</p><h3>What each input means</h3><p>Start with the survey type, because it changes the price more than any slider can. Then describe the parcel as closely as you can. A deed, an old plat or your county's property record will usually help.</p>
+<div class="table-scroll c2" tabindex="0" role="region" aria-labelledby="cap-1"><table><caption class="sr" id="cap-1">What each input means, table</caption>
+<thead>
+<tr>
+<th scope="col">Input</th>
+<th scope="col">What to enter</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Survey type</td>
+<td>The survey a lender, title company, permit office or your own project calls for</td>
+</tr>
+<tr>
+<td>Parcel size</td>
+<td>Acres or square feet. One acre is 43,560 square feet, so a 10,890 square foot lot is a quarter acre</td>
+</tr>
+<tr>
+<td>Terrain</td>
+<td>Flat, rolling or steep</td>
+</tr>
+<tr>
+<td>Vegetation</td>
+<td>Open, some brush or trees, or heavily wooded</td>
+</tr>
+<tr>
+<td>Access</td>
+<td>Whether the crew can reach every side, including gates, water or no road frontage</td>
+</tr>
+<tr>
+<td>Records</td>
+<td>Recorded subdivision plat, earlier survey, older metes and bounds deed (distances and directions), or not sure</td>
+</tr>
+<tr>
+<td>Corners</td>
+<td>How many corners the parcel has, and how many markers are missing or unknown</td>
+</tr>
+<tr>
+<td>Deliverables</td>
+<td>What you want at the end: plat or map, legal description, markers set, lines staked, sealed copies, CAD file, recording, elevation certificate form, or ALTA Table A items</td>
+</tr>
+<tr>
+<td>Shape</td>
+<td>Regular, irregular, or long and narrow</td>
+</tr>
+<tr>
+<td>Improvements</td>
+<td>Buildings, paving, fences, pools or utilities, or vacant land</td>
+</tr>
+<tr>
+<td>Timing</td>
+<td>No rush, needed by a date, or rush</td>
+</tr>
+</tbody>
+</table></div>
+<p>To compare survey types, keep the parcel details the same and change only the type.</p>
+<p>The calculator works in your browser. You do not need an account, and what you enter is not sent to a server. You can copy a quote request checklist, share your settings through a link, and print a summary. Your entries are saved on your device only if you tick the remember box.</p><details class="toc"><summary>On this page</summary><nav aria-label="On this page"><ul><li><a href="#who-its-for">Who this calculator is for</a></li><li><a href="#reading-your-result">Reading your result</a></li><li><a href="#how-much-does-a-land-survey-cost-and-why-there-is-no-single-price">How much does a land survey cost, and why there is no single price</a></li><li><a href="#survey-types">Types of land surveys</a></li><li><a href="#cost-ranges">Published land survey cost ranges</a></li><li><a href="#hiring-a-surveyor-and-comparing-quotes">Hiring a surveyor and comparing quotes</a></li><li><a href="#which-survey">Which survey do I need?</a></li><li><a href="#who-wrote-this-and-how-we-check-it">Who wrote this and how we check it</a></li><li><a href="#frequently-asked-questions">Frequently asked questions</a></li></ul></nav></details>
+<h2 id="who-its-for">Who this calculator is for</h2>
+<p>This land survey cost calculator shows published price ranges for your survey type, and for parcel size where a source states it, with the source and date behind each one. It also helps you work out which survey to ask for and what to send a surveyor so that quotes can be compared.</p>
+<p>It is built for homeowners planning a fence, addition or pool, buyers and sellers who have been told to get a survey, builders and small developers, commercial buyers and title teams, neighbors sorting out a line, and owners asking about an elevation certificate.</p>
+<p><strong>How to read the ranges.</strong> Prices vary by state, region and site. Treat every figure here as a planning range. The real price is the written quote from a surveyor licensed where your property is.</p>
+<p><strong>Please note:</strong> this is an independent cost guide. It is not a surveying firm, it does not give quotes, and nothing here is surveying, legal or title advice. Only a surveyor licensed in the property's state can perform a land survey, set or certify corners, or seal a plat. Read the <a href="/land-survey-cost-calculator-preview/disclaimer/">full disclaimer</a>.</p>
+
+<h2 id="reading-your-result">Reading your result</h2>
+<p><strong>Cost range.</strong> The low and high figures that a named, dated source reports for your survey type. Each card says whether it also matches your parcel size. Where two sources differ, you see both. We do not blend them into one number.</p>
+<p><strong>Cost per acre range.</strong> The low and high cost divided by your acreage, shown only when the source states a parcel size. It helps you compare parcel sizes. Surveyors do not necessarily price this way, and on a small lot the figure can look very high.</p>
+<p><strong>Your settings.</strong> The result repeats what you entered, so a printed or shared estimate still makes sense later.</p>
+<p><strong>"Not enough published data yet."</strong> We have no dated source for that survey type, or for that size. An empty answer is more useful than a guess.</p>
+<p><strong>Choices we cannot price.</strong> Where we have no dated source for the effect of a choice, such as heavy brush or a missing corner, the calculator lists it as something to raise with your surveyor. It does not add a made-up amount.</p>
+<p><strong>Why your quote may differ.</strong> A surveyor prices the work after looking at your deed, records, site and purpose. A quote can land below or above a published range.</p>
+<p>Not sure the survey type is right? Check <a href="#which-survey">which survey fits your job</a> before relying on a number. A lender, title company or county decides what it will accept, and this page cannot promise that for any type.</p>
+<h2 id="how-much-does-a-land-survey-cost-and-why-there-is-no-single-price">How much does a land survey cost, and why there is no single price</h2>
+<p>There is no national fee schedule for land surveys. Two large consumer guides show how far apart published answers can be:</p>
+<ul>
+<li><a href="https://homeguide.com/costs/land-survey-cost" rel="nofollow noopener">HomeGuide</a> (dated January 6, 2026) reports an average cost of $200 to $1,200.</li>
+<li><a href="https://www.angi.com/articles/how-much-does-land-survey-cost.htm" rel="nofollow noopener">Angi</a> (page labeled 2025 data) reports that most homeowners spend $800 to $5,500.</li>
+</ul>
+<p>The guides do not publish enough about their samples to say why they differ. Likely reasons include different mixes of survey types, parcel sizes and regions, but that is our reading, not a proven cause.</p>
+<p><strong>How our ranges are built.</strong> Each figure comes from a dated published source and keeps that source's name, date and unit. Conflicts stay visible. Figures last checked: [PRICES CHECKED DATE]. The <a href="/land-survey-cost-calculator-preview/methodology/">methodology page</a> explains the process and the <a href="/land-survey-cost-calculator-preview/sources/">source list</a> shows each entry.</p>
+<h3 id="what-affects-survey-cost-on-your-parcel">What affects survey cost on your parcel</h3>
+<p>State and region, parcel size and shape, terrain and vegetation, records, corners and deliverables can all change a quote. Each is explained on <a href="/land-survey-cost-calculator-preview/what-affects-survey-cost/">what affects land survey cost</a>.</p>
+<h3 id="why-cost-per-acre-falls-on-bigger-parcels">Why cost per acre falls on bigger parcels</h3>
+<p>Part of a survey happens no matter how big the land is: records research, travel, setting up and drafting. On a larger parcel, that fixed effort is spread over more acres. The boundary also grows more slowly than the area. A square with four times the area has only twice the distance around it.</p>
+<p>Cost per acre is the total cost divided by the number of acres. The two examples below use <strong>made-up figures to show the arithmetic. They are not market prices.</strong></p>
+<p><strong>Example 1: same survey type, two parcel sizes</strong></p>
+<div class="table-scroll c3" tabindex="0" role="region" aria-labelledby="cap-2"><table><caption class="sr" id="cap-2">Why cost per acre falls on bigger parcels, table</caption>
+<thead>
+<tr>
+<th scope="col">Step (made-up figures)</th>
+<th scope="col">1 acre, made up</th>
+<th scope="col">10 acres, made up</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Example total range</td>
+<td>$800 to $1,200</td>
+<td>$2,000 to $3,500</td>
+</tr>
+<tr>
+<td>Low end per acre</td>
+<td>$800 ÷ 1 = $800</td>
+<td>$2,000 ÷ 10 = $200</td>
+</tr>
+<tr>
+<td>High end per acre</td>
+<td>$1,200 ÷ 1 = $1,200</td>
+<td>$3,500 ÷ 10 = $350</td>
+</tr>
+</tbody>
+</table></div>
+<p>The larger parcel costs more in total and much less per acre.</p>
+<p><strong>Example 2: adding to the scope on a half acre lot</strong></p>
+<div class="table-scroll c3" tabindex="0" role="region" aria-labelledby="cap-3"><table><caption class="sr" id="cap-3">Why cost per acre falls on bigger parcels, table 2</caption>
+<thead>
+<tr>
+<th scope="col">Step (made-up figures)</th>
+<th scope="col">Low, made up</th>
+<th scope="col">High, made up</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Example starting range</td>
+<td>$900</td>
+<td>$1,400</td>
+</tr>
+<tr>
+<td>Add example corner resetting ($200 to $400)</td>
+<td>$900 + $200 = $1,100</td>
+<td>$1,400 + $400 = $1,800</td>
+</tr>
+<tr>
+<td>Add example plat recording work ($150 to $300)</td>
+<td>$1,100 + $150 = $1,250</td>
+<td>$1,800 + $300 = $2,100</td>
+</tr>
+<tr>
+<td>Per acre (divide by 0.5)</td>
+<td>$2,500</td>
+<td>$4,200</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="survey-types">Types of land surveys</h2>
+<div class="table-scroll c3" tabindex="0" role="region" aria-labelledby="cap-4"><table><caption class="sr" id="cap-4">Types of land surveys, table</caption>
+<thead>
+<tr>
+<th scope="col">Survey</th>
+<th scope="col">What it is for</th>
+<th scope="col">Typical job</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Boundary (property line)</td>
+<td>Establishing where your lines and corners are</td>
+<td>Fence, addition, purchase, neighbor question</td>
+</tr>
+<tr>
+<td>ALTA/NSPS land title</td>
+<td>A survey to a national standard for title and lending work</td>
+<td>Commercial purchase or loan</td>
+</tr>
+<tr>
+<td>Topographic</td>
+<td>Mapping elevations, contours and site features</td>
+<td>Design, grading, drainage</td>
+</tr>
+<tr>
+<td>Mortgage or location</td>
+<td>Showing improvements in relation to a lot for a lender or title file</td>
+<td>A home closing, where requested</td>
+</tr>
+<tr>
+<td>Subdivision</td>
+<td>Preparing a plat that divides a parcel</td>
+<td>Splitting land</td>
+</tr>
+<tr>
+<td>Construction staking</td>
+<td>Marking where planned work goes</td>
+<td>Building</td>
+</tr>
+<tr>
+<td>As-built</td>
+<td>Recording what was actually built</td>
+<td>After construction</td>
+</tr>
+<tr>
+<td>Elevation certificate</td>
+<td>Recording a building's elevation information for floodplain purposes</td>
+<td>Flood rating, permits, map change requests</td>
+</tr>
+</tbody>
+</table></div>
+<p>Names and expectations vary from place to place, so describe your purpose as well as the survey name. Read more about the <a href="/land-survey-cost-calculator-preview/types-of-land-surveys/">types of land surveys</a>, or go straight to <a href="/land-survey-cost-calculator-preview/boundary-survey-cost/">boundary survey cost</a>, <a href="/land-survey-cost-calculator-preview/alta-survey-cost/">ALTA survey cost</a> or <a href="/land-survey-cost-calculator-preview/topographic-survey-cost/">topographic survey cost</a>.</p>
+<p>An elevation certificate can be certified by a land surveyor, engineer or architect whom state law authorizes to certify elevation information.</p>
+<h2 id="cost-ranges">Published land survey cost ranges</h2>
+<p>Read each row across. Check what survey type and size the figure covers, who published it and when. A gap between two columns is information: ask a local surveyor, and do not split the difference.</p>
+<p><strong>By survey type</strong></p>
+<div class="table-scroll c3" tabindex="0" role="region" aria-labelledby="cap-5"><table><caption class="sr" id="cap-5">Published land survey cost ranges, table</caption>
+<thead>
+<tr>
+<th scope="col">Survey type</th>
+<th scope="col">HomeGuide, January 6, 2026</th>
+<th scope="col">Angi, page labeled 2025 data</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Boundary</td>
+<td>$300 to $900 (up to half an acre)</td>
+<td>$1,200 to $5,500 (size not stated)</td>
+</tr>
+<tr>
+<td>Topographic</td>
+<td>$400 to $1,500</td>
+<td>$2,000 to $6,500</td>
+</tr>
+<tr>
+<td>Mortgage or location</td>
+<td>$200 to $700</td>
+<td>$1,500 to $4,500</td>
+</tr>
+<tr>
+<td>ALTA/NSPS</td>
+<td>$1,200 to $4,000</td>
+<td>$2,500 to $10,000</td>
+</tr>
+<tr>
+<td>Subdivision</td>
+<td>$300 to $1,000</td>
+<td>No figure</td>
+</tr>
+<tr>
+<td>Construction staking (listed as new construction)</td>
+<td>$400 to $1,800</td>
+<td>$1,800 to $6,500</td>
+</tr>
+<tr>
+<td>As-built</td>
+<td>$400 to $1,500</td>
+<td>$1,600 to $3,800</td>
+</tr>
+<tr>
+<td>Elevation certificate</td>
+<td>No figure</td>
+<td>No figure</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>By parcel size</strong></p>
+<div class="table-scroll c4" tabindex="0" role="region" aria-labelledby="cap-6"><table><caption class="sr" id="cap-6">Published land survey cost ranges, table 2</caption>
+<thead>
+<tr>
+<th scope="col">Parcel size</th>
+<th scope="col">HomeGuide: basic boundary survey, total</th>
+<th scope="col">Same figures per acre (our division)</th>
+<th scope="col">Angi: total, survey type not stated</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.5 acre</td>
+<td>$300 to $900</td>
+<td>$600 to $1,800</td>
+<td>Not listed</td>
+</tr>
+<tr>
+<td>1 acre</td>
+<td>$500 to $1,000</td>
+<td>$500 to $1,000</td>
+<td>$1,500 to $3,500</td>
+</tr>
+<tr>
+<td>5 acres</td>
+<td>$1,000 to $3,000</td>
+<td>$200 to $600</td>
+<td>$2,500 to $4,400</td>
+</tr>
+<tr>
+<td>10 acres</td>
+<td>$1,500 to $4,000</td>
+<td>$150 to $400</td>
+<td>$3,600 to $6,500</td>
+</tr>
+<tr>
+<td>25 acres</td>
+<td>$2,000 to $5,000</td>
+<td>$80 to $200</td>
+<td>$5,500 to $12,000</td>
+</tr>
+<tr>
+<td>50 acres</td>
+<td>$5,000 to $7,000</td>
+<td>$100 to $140</td>
+<td>$10,000 to $25,000</td>
+</tr>
+<tr>
+<td>75 acres</td>
+<td>$6,000 to $8,000</td>
+<td>$80 to $110</td>
+<td>Not listed</td>
+</tr>
+<tr>
+<td>100 acres</td>
+<td>$7,000 to $9,000</td>
+<td>$70 to $90</td>
+<td>Not listed</td>
+</tr>
+</tbody>
+</table></div>
+<p>These are third-party figures, not our own measurements and not quotes. Last checked: [PRICES CHECKED DATE].</p>
+<p><strong>How much does it cost to survey one acre?</strong> The two guides report $500 to $1,000 (HomeGuide, basic boundary survey) and $1,500 to $3,500 (Angi, type not stated). Your corners, records and site decide where a real quote falls.</p>
+<h3 id="property-survey-cost">Property survey cost</h3>
+<p>"Property survey cost" most often means the price of a boundary survey, but a lender or permit office may mean something else. See <a href="/land-survey-cost-calculator-preview/property-survey-cost/">property survey cost</a> to work out which one you were asked for, and <a href="/land-survey-cost-calculator-preview/cost-per-acre/">land survey cost per acre</a> for parcel size.</p>
+<h2 id="hiring-a-surveyor-and-comparing-quotes">Hiring a surveyor and comparing quotes</h2>
+<p><strong>Check the license first.</strong> Surveyors are licensed by state boards. Look up the person or firm with the board in the state where the property sits, and confirm the license is active. NCEES keeps a <a href="https://ncees.org/boards" rel="noopener">directory of state licensing boards</a> that can point you to the right one; NCEES itself does not issue licenses.</p>
+<p><strong>Send every surveyor the same package:</strong></p>
+<ul>
+<li>Property address and parcel number</li>
+<li>Your deed, and any plat or earlier survey you have</li>
+<li>Approximate size, shape, terrain and access notes</li>
+<li>Why you need the survey, and who asked for it</li>
+<li>The deliverables you want</li>
+<li>Your deadline</li>
+</ul>
+<p><strong>How do I get comparable quotes?</strong> Give each surveyor that same package and ask each to list what is included. A lower price may simply cover less.</p>
+<p><strong>Questions to ask before you sign</strong></p>
+<ol>
+<li>Will you find existing corners, set new markers, or both? How many?</li>
+<li>Will I get a signed and sealed drawing?</li>
+<li>Is recording or filing included, if it applies?</li>
+<li>What could change the price after you start?</li>
+<li>When will field work happen, and when will I receive the drawing?</li>
+<li>What is left out?</li>
+</ol>
+<p><strong>How long does a land survey take?</strong> We have no verified national figure. It depends on the surveyor's schedule, records, weather and scope. Published claims about ALTA timing differ, so ask for a delivery date in writing and book early if a closing depends on it.</p>
+<p><strong>Who pays when buying or selling?</strong> We have not verified any national rule. Check your purchase agreement and local practice, and ask your agent or closing attorney.</p>
+<h3 id="alta-survey-cost-and-table-a">ALTA survey cost and Table A</h3>
+<p>An ALTA/NSPS Land Title Survey follows the <a href="https://cdn.ymaws.com/nsps.us.com/resource/resmgr/alta_standards/2026_OFFICIAL_FINAL_PDF_ALTA.pdf" rel="noopener">2026 Minimum Standard Detail Requirements</a>, adopted by <a href="https://www.alta.org/topics/topic-land-survey-standards" rel="noopener">ALTA</a> and NSPS and effective February 23, 2026. Earlier editions are superseded.</p>
+<p><strong>What does it include, and why does it cost more?</strong> It combines field work and title-related research to a written national standard, plus any optional Table A items the client selects. Table A items cover things such as setting monuments, flood zone classification, land area, vertical relief, zoning information, building dimensions, parking and evidence of underground utilities. Item 20, new in 2026, is a table summarizing potential encroachments and conditions. Item 21 is for other negotiated items. Each selection can add work.</p>
+<p>Ask the lender and title company which items they require, and name the 2026 standard in your request. Published ranges are in the table above; more is on the <a href="/land-survey-cost-calculator-preview/alta-survey-cost/">ALTA survey cost page</a>.</p>
+<p>See how to <a href="/land-survey-cost-calculator-preview/how-to-hire-a-surveyor/">hire a surveyor</a> and use the <a href="/land-survey-cost-calculator-preview/survey-quote-checklist/">survey quote checklist</a>.</p>
+<h2 id="which-survey">Which survey do I need?</h2>
+<p>Start with the job, then confirm with whoever will rely on the result.</p>
+<div class="table-scroll c3" tabindex="0" role="region" aria-labelledby="cap-7"><table><caption class="sr" id="cap-7">Which survey do I need?, table</caption>
+<thead>
+<tr>
+<th scope="col">Your situation</th>
+<th scope="col">Where to start</th>
+<th scope="col">Confirm with</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Building a fence</td>
+<td>Boundary survey</td>
+<td>Your city or county permit office</td>
+</tr>
+<tr>
+<td>Neighbor or boundary dispute</td>
+<td>Boundary survey; a dispute may also need an attorney</td>
+<td>A licensed surveyor</td>
+</tr>
+<tr>
+<td>Buying or selling a home</td>
+<td>Ask what is required; consider a boundary survey if lines matter</td>
+<td>Lender, title company, agent or attorney</td>
+</tr>
+<tr>
+<td>Addition, pool or new building</td>
+<td>Boundary, and topographic if the design needs elevations</td>
+<td>Permit office and designer</td>
+</tr>
+<tr>
+<td>Commercial purchase or loan</td>
+<td>ALTA/NSPS</td>
+<td>Lender and title company</td>
+</tr>
+<tr>
+<td>Flood rating, floodplain permit or flood map change</td>
+<td>Elevation certificate</td>
+<td>Insurance agent or local floodplain office</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What is the difference between a boundary survey and a property survey?</strong> "Property line survey" usually means a boundary survey. "Property survey" is looser and may mean any survey of a property, so ask what will be delivered.</p>
+<p><strong>Boundary survey or mortgage survey?</strong> A boundary survey is the one aimed at establishing your lines and corners. A mortgage or location survey is a more limited product for a loan or title file and should not be used to place a fence. Oklahoma, for example, <a href="https://oklahoma.gov/pes/resources/regulatory-documents/administrative-rules/chapter-15/subchapter-13/subchapters-245-15-13-1---245-15-13-4.html" rel="noopener">requires a mortgage inspection report to carry a label</a> saying it is not a land or boundary survey. That is one state's rule, not a national one.</p>
+<p><strong>Do I need an elevation certificate to buy flood insurance?</strong> FEMA's <a href="https://www.fema.gov/sites/default/files/documents/fema_floodplain_elevation-certificate-faq_2023.pdf" rel="noopener">Elevation Certificate FAQ</a> says one is not required to purchase flood insurance, and the National Flood Insurance Program's <a href="https://agents.floodsmart.gov/write-policy/elevation-certificates" rel="noopener">page for agents</a> says the same for program coverage. A certificate can help identify a discount, and may be needed for local floodplain rules or a map change request. Government consumer pages do not all word this the same way for high-risk zones, so confirm with your insurance agent.</p>
+<p><strong>Can I reuse an old survey?</strong> Sometimes it is useful, but do not assume it will be accepted. Buildings, fences, easements or records may have changed. Published claims that a survey stays good for a set number of years are not something we could verify. Send the old drawing to a licensed surveyor, and ask your lender or title company what they will accept.</p>
+<p>A smaller survey is a sensible choice when it answers your real question. A cheaper one that cannot answer it is money spent twice.</p>
+<p>Compare the <a href="/land-survey-cost-calculator-preview/types-of-land-surveys/">types of land surveys</a> or read <a href="/land-survey-cost-calculator-preview/how-to-hire-a-surveyor/">how to hire a surveyor</a>.</p>
+<h2 id="who-wrote-this-and-how-we-check-it">Who wrote this and how we check it</h2>
+<p><strong>Author and owner: Rachel Donovan.</strong> She is not a licensed surveyor, and this site is not a surveying firm.</p>
+<p>Published: [PUBLISH DATE] · Last checked: [LAST CHECKED DATE] · Prices checked: [PRICES CHECKED DATE]</p>
+<ul>
+<li><strong>Method.</strong> Cost ranges come from named, dated sources, shown separately where they disagree. See <a href="/land-survey-cost-calculator-preview/methodology/">methodology</a> and <a href="/land-survey-cost-calculator-preview/sources/">sources</a>.</li>
+<li><strong>Official facts.</strong> Standards are checked against ALTA and NSPS, licensing against state boards, and flood information against FEMA. This site is not any of those organizations and is not endorsed by them.</li>
+<li><strong>Corrections.</strong> If you find an error, tell us. Corrections are dated and logged in the <a href="/land-survey-cost-calculator-preview/changelog/">changelog</a>.</li>
+<li><strong>Privacy.</strong> The calculator runs in your browser and does not ask for an account. Read the <a href="/land-survey-cost-calculator-preview/privacy/">privacy page</a>.</li>
+<li><strong>Limits.</strong> General information only. We do not survey land or give quotes. Only a surveyor licensed in the property's state can perform a land survey, set or certify corners, or seal a plat. See the <a href="/land-survey-cost-calculator-preview/disclaimer/">disclaimer</a>.</li>
+</ul>
+<p><a href="/land-survey-cost-calculator-preview/about/">About this site</a> · <a href="/land-survey-cost-calculator-preview/contact/">Contact</a>: [CONTACT EMAIL placeholder: contact@ the placeholder domain]</p>
+<h2 id="frequently-asked-questions">Frequently asked questions</h2>
+<h3 id="is-the-calculator-result-a-quote">Is the calculator result a quote?</h3>
+<p>No. It is a planning range from published sources. Only a surveyor who has reviewed your property and purpose can quote the work.</p>
+<h3 id="why-does-one-website-say-hundreds-and-another-say-thousands">Why does one website say hundreds and another say thousands?</h3>
+<p>They may be counting different survey types, lot sizes, places and scopes. Compare the unit and scope before comparing the dollars.</p>
+<h3 id="i-only-need-one-property-line-will-that-cost-less">I only need one property line. Will that cost less?</h3>
+<p>Possibly, but not in proportion. Research and field control may be needed even for one line. Ask the surveyor to price both options.</p>
+<h3 id="is-a-county-gis-or-tax-map-the-same-as-a-survey">Is a county GIS or tax map the same as a survey?</h3>
+<p>No. It can help you picture a parcel, but it does not set or certify your corners.</p>
+<h3 id="can-i-survey-my-own-property-or-find-the-pins-myself">Can I survey my own property or find the pins myself?</h3>
+<p>You may spot a marker, but a found pin is not proof of a corner. Surveying and certifying boundaries is work for a licensed surveyor.</p>
+<h3 id="will-the-surveyor-place-stakes-or-pins">Will the surveyor place stakes or pins?</h3>
+<p>Only if the scope includes it. Ask for the number of corners to be found or set, and whether lines will be staked.</p>
+<h3 id="does-the-buyer-always-pay-for-the-survey">Does the buyer always pay for the survey?</h3>
+<p>We have not verified that either side always pays. Your contract is the place to look.</p>
+<h3 id="when-should-i-book-a-survey-before-closing">When should I book a survey before closing?</h3>
+<p>As soon as you know one is needed. Ask for a written delivery date and tell your closing team if it does not fit.</p>
+<p><a href="#calculator">Back to the calculator</a></p>
+</main>
+<footer class="site"><div class="wrap">
+<nav aria-label="Guides"><h2>Guides and tools</h2><ul><li><a href="/land-survey-cost-calculator-preview/">Calculator</a></li><li><a href="/land-survey-cost-calculator-preview/boundary-survey-cost/">Boundary cost</a></li><li><a href="/land-survey-cost-calculator-preview/alta-survey-cost/">ALTA cost</a></li><li><a href="/land-survey-cost-calculator-preview/topographic-survey-cost/">Topographic cost</a></li><li><a href="/land-survey-cost-calculator-preview/property-survey-cost/">Property survey cost</a></li><li><a href="/land-survey-cost-calculator-preview/cost-per-acre/">Cost per acre</a></li><li><a href="/land-survey-cost-calculator-preview/types-of-land-surveys/">Survey types</a></li><li><a href="/land-survey-cost-calculator-preview/how-to-hire-a-surveyor/">Hiring</a></li><li><a href="/land-survey-cost-calculator-preview/what-affects-survey-cost/">Cost factors</a></li><li><a href="/land-survey-cost-calculator-preview/survey-quote-checklist/">Quote checklist</a></li></ul></nav>
+<nav aria-label="About this site"><h2>About this site</h2><ul><li><a href="/land-survey-cost-calculator-preview/about/">About</a></li><li><a href="/land-survey-cost-calculator-preview/methodology/">Methodology</a></li><li><a href="/land-survey-cost-calculator-preview/sources/">Sources</a></li><li><a href="/land-survey-cost-calculator-preview/changelog/">Changelog</a></li><li><a href="/land-survey-cost-calculator-preview/contact/">Contact</a></li><li><a href="/land-survey-cost-calculator-preview/privacy/">Privacy</a></li><li><a href="/land-survey-cost-calculator-preview/disclaimer/">Disclaimer</a></li></ul></nav>
+<p><strong>Licensed surveyor disclaimer.</strong> General information only. Not a quote and not surveying, legal or title advice. Only a surveyor licensed in the property's state can perform a land survey, set or certify corners, or seal a plat. This site is not a surveying firm or a licensing body, and it is not ALTA, NSPS or FEMA.</p>
+<p>Written and maintained by Rachel Donovan, author and owner. Not a licensed surveyor.</p>
+</div></footer>
+<div id="sticky" hidden><span id="sticky-text"></span><a href="#results">See details</a></div>
+<div id="printout"></div>
+</body>
+</html>

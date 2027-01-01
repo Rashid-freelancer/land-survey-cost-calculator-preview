@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-PtdI6/36DhPdMEgjNWV5ExIEqFovVcjUHPeOyApfBhs='; style-src 'sha256-A/pwiXZ0Ya65j2bS9OXo/ZPz2sHBEamoPTL/r8CTHc4='; img-src 'self'; manifest-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'; require-trusted-types-for 'script'; trusted-types lsc">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>How Our Land Survey Cost Ranges Work</title>
+<meta name="description" content="The rules behind the calculator: sources, matching, rounding, cost per acre, conflicting guides, worked examples and testing limits.">
+<link rel="canonical" href="https://rashid-freelancer.github.io/land-survey-cost-calculator-preview/methodology/">
+<meta property="og:title" content="How Our Land Survey Cost Ranges Work">
+<meta property="og:description" content="The rules behind the calculator: sources, matching, rounding, cost per acre, conflicting guides, worked examples and testing limits.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Land Survey Cost Calculator">
+<meta property="og:url" content="https://rashid-freelancer.github.io/land-survey-cost-calculator-preview/methodology/">
+<meta property="og:image" content="https://rashid-freelancer.github.io/land-survey-cost-calculator-preview/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Land Survey Cost Calculator">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How Our Land Survey Cost Ranges Work">
+<meta name="twitter:description" content="The rules behind the calculator: sources, matching, rounding, cost per acre, conflicting guides, worked examples and testing limits.">
+<meta name="twitter:image" content="https://rashid-freelancer.github.io/land-survey-cost-calculator-preview/assets/og-image.png">
+<meta name="theme-color" content="#14263a">
+<link rel="icon" href="/land-survey-cost-calculator-preview/favicon.ico" sizes="32x32">
+<link rel="icon" href="/land-survey-cost-calculator-preview/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/land-survey-cost-calculator-preview/assets/icon-180.png">
+<link rel="manifest" href="/land-survey-cost-calculator-preview/site.webmanifest">
+<style>:root{--ink:#14263a;--muted:#4a5a6b;--paper:#fff;--sheet:#eef2f5;--line:#c5d0da;--field:#5f7284;--blue:#0b4f8a;--flag:#b4430a;--flag-lit:#ff7a2f;--err:#a3141b;--r:4px}*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-padding-top:12px}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;overflow-wrap:break-word}.wrap{max-width:1080px;margin:0 auto;padding:0 16px}main{display:block;padding-top:4px;padding-bottom:56px}main>*{max-width:44rem}main>#calc-app,main>#compare{max-width:none}h1,h2,h3,h4{line-height:1.2;letter-spacing:-.01em;text-wrap:balance}h1{font-size:clamp(1.65rem,1.3rem + 1.6vw,2.5rem);font-weight:800;margin:.35em 0 .3em}h2{font-size:1.4rem;margin:2.2em 0 .6em;padding-top:.7em;border-top:2px solid var(--ink)}h3{font-size:1.15rem;margin:1.5em 0 .45em}h4{margin:0 0 6px;font-size:1rem}a{color:var(--blue);text-underline-offset:3px}:focus-visible{outline:3px solid var(--flag);outline-offset:2px}main:focus{outline:none}.skip{position:absolute;left:8px;top:-80px;background:#fff;padding:10px 14px;border:2px solid var(--flag);z-index:20;min-height:44px}.skip:focus{top:8px}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}[hidden]{display:none!important}header.site{background:var(--ink);color:#fff}header.site :focus-visible,footer.site :focus-visible{outline-color:var(--flag-lit)}header.site .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;column-gap:12px;padding-top:6px;padding-bottom:6px}.brand{display:inline-flex;flex:1 1 0;min-width:0;align-items:center;gap:10px;min-height:44px;font-weight:700;line-height:1.2;text-decoration:none;color:#fff}.brand img{width:28px;height:28px;flex:none;border:1px solid #ffffff55;border-radius:var(--r)}.menu-btn{display:none;color:#fff;background:transparent;border-color:#ffffff80}#site-nav{flex-basis:100%}#site-nav ul{display:flex;flex-wrap:wrap;gap:0 2px;list-style:none;margin:0;padding:0}#site-nav a{display:inline-flex;align-items:center;min-height:44px;min-width:44px;padding:0 10px;color:#e4ecf3;text-decoration:none;border-bottom:3px solid transparent}#site-nav a:hover{color:#fff;text-decoration:underline}#site-nav a[aria-current=page]{color:#fff;border-bottom-color:var(--flag-lit);font-weight:700}@media(max-width:899px){html.js .menu-btn{display:inline-flex}html.js #site-nav{display:none}html.js #site-nav.open{display:block;border-top:1px solid #ffffff33;margin-top:6px}#site-nav ul{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}}.crumbs ol{list-style:none;padding:0;margin:0;font-size:.9rem;color:var(--muted);line-height:1.4}.crumbs li{display:inline}.crumbs li+li:before{content:"/";margin:0 8px}.crumbs a{display:inline-flex;align-items:center;min-height:44px;min-width:44px}.byline{color:var(--muted);font-size:.875rem;line-height:1.45;margin:0 0 12px}.promise{font-size:1.05rem;margin:0 0 14px;color:var(--muted)}.related{font-size:.95rem}.toc{background:var(--sheet);border-left:4px solid var(--ink);padding:4px 14px;margin:18px 0}.toc ul{list-style:none;margin:0;padding:0}.toc a{display:flex;align-items:center;min-height:44px}summary{min-height:44px;padding:10px 0;font-weight:650;cursor:pointer}.count{color:var(--flag);font-weight:700}.table-scroll{overflow-x:auto;margin:14px 0 18px;border:1px solid var(--line);border-top:3px solid var(--ink);background:linear-gradient(90deg,#fff 30%,#fff0) left/40px 100% no-repeat local,linear-gradient(270deg,#fff 30%,#fff0) right/40px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,#14263a40,#0000) left/14px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,#14263a40,#0000) right/14px 100% no-repeat scroll}table{border-collapse:collapse;width:100%;font-size:.95rem;font-variant-numeric:tabular-nums;line-height:1.45}.c4 table{min-width:520px}.c5 table{min-width:700px}th,td{border-bottom:1px solid var(--line);padding:10px;text-align:left;vertical-align:top;overflow-wrap:normal}thead th{background:var(--sheet);font-size:.875rem}.c4 :is(th,td):first-child,.c5 :is(th,td):first-child{position:sticky;left:0;max-width:42vw;border-right:1px solid var(--line)}.c4 td:first-child,.c5 td:first-child{background:#fff;font-weight:600}tr:last-child td{border-bottom:0}.scroll-hint{font-size:.875rem;color:var(--muted);margin:10px 0 -8px}footer.site{background:var(--ink);color:#dbe5ee;padding:24px 0 36px;font-size:.95rem}footer.site ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:0 16px}footer.site a{display:inline-flex;align-items:center;min-height:44px;min-width:44px;color:#fff}footer.site h2{font-size:1rem;margin:14px 0 4px;padding:0;border:0;color:#fff}footer.site p{max-width:44rem}fieldset{border:0;padding:0;margin:0 0 14px;min-width:0}legend,.lbl{font-weight:650;display:block;margin-bottom:4px;padding:0}.lbl{margin-top:12px}.lbl.first{margin-top:0}input[type=text],input[type=date],select,textarea{font:inherit;width:100%;min-height:48px;padding:10px;border:1.5px solid var(--field);border-radius:var(--r);background:#fff;color:var(--ink)}#size,#low,#high{font-size:1.25rem;font-weight:700;font-variant-numeric:tabular-nums}textarea{font-size:1rem;line-height:1.5;background:var(--sheet)}[aria-invalid=true]{border:2px solid var(--err)!important}.err{color:var(--err);font-weight:650;margin:4px 0}.err:empty{margin:0}.warn{border-left:4px solid var(--flag);background:#fdf0e8;padding:10px 12px;margin:8px 0;font-weight:650}.reason,.hint{color:var(--muted);font-size:.9rem;margin:4px 0}.reason:empty,.hint:empty{margin:0}.choice{display:flex;align-items:center;gap:10px;min-height:44px;min-width:44px;cursor:pointer}.choice input{width:22px;height:22px;flex:none;accent-color:var(--blue)}input:disabled+span{color:var(--muted);text-decoration:line-through}.choices{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:0 12px}.sizerow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:end}.seg{display:flex;margin:0}.seg legend{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.seg label{display:flex;position:relative;cursor:pointer}.seg input{position:absolute;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}.seg span{display:flex;align-items:center;justify-content:center;min-height:48px;min-width:64px;padding:0 10px;border:1.5px solid var(--field);font-weight:600}.seg label+label span{border-left:0;border-radius:0 var(--r) var(--r) 0}.seg label:first-of-type span{border-radius:var(--r) 0 0 var(--r)}.seg input:checked+span{background:var(--ink);border-color:var(--ink);color:#fff}.seg input:focus-visible+span{outline:3px solid var(--flag);outline-offset:2px}button,.btn{font:inherit;font-weight:650;display:inline-flex;align-items:center;justify-content:center;min-height:46px;min-width:44px;padding:8px 16px;border:1.5px solid var(--blue);border-radius:var(--r);background:#fff;color:var(--blue);cursor:pointer;text-decoration:none;touch-action:manipulation}button.primary,.btn.primary{background:var(--blue);color:#fff}button.quiet{border-color:var(--field);color:var(--ink)}button.menu-btn{background:transparent;color:#fff;border-color:#ffffff80}button:disabled{border-color:var(--field);color:var(--muted);background:var(--sheet);cursor:not-allowed}.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}.row:empty{margin:0}.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;align-items:start}.undo{display:inline-flex;align-items:center;gap:8px;color:var(--muted)}#calc-app,#compare{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;margin:12px 0}@media(min-width:960px){#calc-app{grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:start;gap:28px}#readout{display:none}#readout:has([data-sample]){display:none}}html:not(.js) #calc-app,html:not(.js) #compare,html:not(.js) #sticky,html:not(.js) .js-only{display:none!important}.panel{border:1px solid var(--line);border-top:4px solid var(--ink);padding:16px;min-width:0;background:#fff}#results{background:var(--sheet);min-height:560px}#results>h3{margin-top:0}.flag{color:var(--flag);white-space:nowrap}.readout{background:var(--sheet);border-left:4px solid var(--flag);padding:10px 12px;margin:12px 0;min-height:132px}.readout p{margin:0 0 4px}.ro-head{font-weight:700;margin:0 0 6px}.ro-line{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-variant-numeric:tabular-nums}.ro-line strong{font-size:1.2rem}.ro-more{display:inline-flex;align-items:center;min-height:44px}.savebar{border-top:1px solid var(--line);margin-top:10px;padding-top:6px}.savebar .choice{font-size:.95rem}.echo:empty{display:none}.next{border-top:2px solid var(--ink);margin:16px 0;padding-top:12px}.row.minor button{font-weight:600;font-size:.925rem;border-color:var(--line);padding:8px 12px}.card{background:#fff;border:1px solid var(--line);padding:12px 14px;margin:10px 0}.card p{margin:6px 0}.card h3,.card h4{font-size:1rem;margin:0}.card :is(h3,h4) a{display:inline-flex;align-items:center;min-height:44px;min-width:44px}.big{font-size:1.75rem;line-height:1.15;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums;margin:0!important}.dim{display:block;width:100%;overflow:visible;margin:8px 0}.dim .base{fill:var(--line)}.dim .span{fill:var(--blue);opacity:.35}.dim .tick{fill:var(--blue)}.dim .tick.end{transform:translate(-3px)}.tool{margin:18px 0}.tool h2{margin-top:0;padding:0;border:0}.tool h3{margin-top:1.1em}.tool .card h3{margin:0}.tool .out{background:var(--sheet);padding:12px;margin:12px 0;min-height:120px}.tool .out .ro-head{margin:0}#alta-tool .out{margin-top:0}.picker ul{list-style:none;padding:0;margin:0}.picker li a{display:flex;align-items:center;min-height:52px;border-top:1px solid var(--line);font-weight:600}.banner{border:2px dashed var(--flag);padding:8px 12px;font-weight:600;margin:0 0 10px}.cols{display:grid;gap:12px}@media(min-width:720px){.cols{grid-template-columns:repeat(3,minmax(0,1fr))}}dl{margin:8px 0}dt{font-weight:600;margin-top:8px}dd{margin:0}#compare{margin-top:0}#compare>*{min-width:0;margin-bottom:0}#compare textarea{max-width:44rem}#sticky{position:fixed;left:0;right:0;bottom:0;background:var(--ink);color:#fff;border-top:3px solid var(--flag-lit);padding:6px 12px;display:flex;gap:10px;justify-content:space-between;align-items:center;font-size:.875rem;z-index:5}#sticky a{display:inline-flex;align-items:center;min-height:44px;min-width:88px;font-weight:700;color:#fff}@media(min-width:960px){#sticky{display:none!important}}@media(max-width:959px){html{scroll-padding-bottom:110px}body.has-sticky{padding-bottom:110px}}@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}#printout{display:none}@media print{body.print-summary>*{display:none!important}body.print-summary>#printout{display:block!important;color:#000;font-size:11pt}#printout pre{white-space:pre-wrap;font:inherit}header.site,footer.site,.skip,.toc,.crumbs,#sticky,.scroll-hint{display:none!important}.table-scroll{overflow:visible;background:none}.table-scroll table{min-width:0}}@media(max-width:599px){.crumbs li:last-child{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.next .row .primary,.next .row .btn{flex:1 1 100%}.row.minor{display:grid;grid-template-columns:1fr 1fr}}#alta-tool #tool-out:empty{min-height:100vh}@media(max-width:420px){#inputs .sizerow{grid-template-columns:minmax(0,1fr)}#inputs .seg{justify-self:start}}</style>
+<script>document.documentElement.className='js'</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://rashid-freelancer.github.io/land-survey-cost-calculator-preview/#website", "name": "Land Survey Cost Calculator", "url": "https://rashid-freelancer.github.io/land-survey-cost-calculator-preview/", "inLanguage": "en-US", "publisher": {"@id": "https://rashid-freelancer.github.io/land-survey-cost-calculator-preview/#author"}}, {"@type": "WebPage", "@id": "https://rashid-freelancer.github.io/land-survey-cost-calculator-preview/methodology/#webpage", "url": "https://rashid-freelancer.github.io/land-survey-cost-calculator-preview/methodology/", "name": "Methodology: How the Cost Ranges Work", "description": "The rules behind the calculator: sources, matching, rounding, cost per acre, conflicting guides, worked examples and testing limits.", "isPartOf": {"@id": "https://rashid-freelancer.github.io/land-survey-cost-calculator-preview/#website"}, "author": {"@id": "https://rashid-freelancer.github.io/land-survey-cost-calculator-preview/#author"}, "inLanguage": "en-US"}, {"@type": "Person", "@id": "https://rashid-freelancer.github.io/land-survey-cost-calculator-preview/#author", "name": "Rachel Donovan", "url": "https://rashid-freelancer.github.io/land-survey-cost-calculator-preview/about/"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://rashid-freelancer.github.io/land-survey-cost-calculator-preview/"}, {"@type": "ListItem", "position": 2, "name": "Methodology: How the Cost Ranges Work", "item": "https://rashid-freelancer.github.io/land-survey-cost-calculator-preview/methodology/"}]}]}</script>
+<script defer src="/land-survey-cost-calculator-preview/static/common.3b0cf40785.js"></script>
+<meta name="robots" content="noindex,nofollow,noarchive"></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="/land-survey-cost-calculator-preview/"><img src="/land-survey-cost-calculator-preview/favicon.svg" alt="" width="28" height="28">Land Survey Cost Calculator</a>
+<button type="button" class="menu-btn" aria-expanded="false" aria-controls="site-nav">Menu</button>
+<nav id="site-nav" aria-label="Main"><ul><li><a href="/land-survey-cost-calculator-preview/">Calculator</a></li><li><a href="/land-survey-cost-calculator-preview/boundary-survey-cost/">Boundary cost</a></li><li><a href="/land-survey-cost-calculator-preview/alta-survey-cost/">ALTA cost</a></li><li><a href="/land-survey-cost-calculator-preview/topographic-survey-cost/">Topographic cost</a></li><li><a href="/land-survey-cost-calculator-preview/cost-per-acre/">Cost per acre</a></li><li><a href="/land-survey-cost-calculator-preview/types-of-land-surveys/">Survey types</a></li><li><a href="/land-survey-cost-calculator-preview/how-to-hire-a-surveyor/">Hiring</a></li><li><a href="/land-survey-cost-calculator-preview/survey-quote-checklist/">Quote checklist</a></li></ul></nav>
+</div></header>
+<main class="wrap" id="main" tabindex="-1">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/land-survey-cost-calculator-preview/">Home</a></li><li aria-current="page">Methodology: How the Cost Ranges Work</li></ol></nav><h1 id="methodology-how-the-cost-ranges-work">Methodology: How the Cost Ranges Work</h1><p class="byline">By <a href="/land-survey-cost-calculator-preview/about/">Rachel Donovan</a>, author and owner. Last checked: [LAST CHECKED DATE]</p>
+<p>The <a href="/land-survey-cost-calculator-preview/">land survey cost calculator</a> does not predict your price. It looks up ranges that named sources have published, tells you how closely each one matches what you described, and keeps them apart when they disagree.</p>
+<p class="related">Related: <a href="/land-survey-cost-calculator-preview/sources/">the sources register</a>.</p>
+<p>This page sets out every rule it follows. Who writes it is explained on the <a href="/land-survey-cost-calculator-preview/about/">about page</a>. The full list of references is in the <a href="/land-survey-cost-calculator-preview/sources/">sources register</a>.</p>
+<details class="toc"><summary>On this page</summary><nav aria-label="On this page"><ul><li><a href="#where-the-numbers-come-from">Where the numbers come from</a></li><li><a href="#how-a-range-is-matched-to-your-parcel">How a range is matched to your parcel</a></li><li><a href="#why-we-never-average-conflicting-guides">Why we never average conflicting guides</a></li><li><a href="#state-and-region">State and region</a></li><li><a href="#rounding">Rounding</a></li><li><a href="#cost-per-acre">Cost per acre</a></li><li><a href="#scope-adjustments">Scope adjustments</a></li><li><a href="#worked-examples">Worked examples</a></li><li><a href="#comparing-options">Comparing options</a></li><li><a href="#the-job-helper">The job helper</a></li><li><a href="#checklist-sharing-and-saving">Checklist, sharing and saving</a></li><li><a href="#tools-on-other-pages">Tools on other pages</a></li><li><a href="#what-has-been-tested-and-what-has-not">What has been tested, and what has not</a></li><li><a href="#limits">Limits</a></li></ul></nav></details><h2 id="where-the-numbers-come-from">Where the numbers come from</h2>
+<p>Two kinds of source are used, for two different jobs.</p>
+<p><strong>Cost guides</strong> supply prices. The calculator currently draws on HomeGuide (dated January 6, 2026) and Angi (page labeled 2025 data). These are third-party figures. Neither publishes enough about its sample for us to test it.</p>
+<p><strong>Official sources</strong> supply rules. Standards facts come from ALTA and NSPS. Licensing facts come from state licensing boards, reached through the NCEES directory. Flood and elevation certificate facts come from FEMA. A cost guide is never used as a source for a standard, a license rule or a flood rule.</p>
+<p>Price figures were last checked on [PRICES CHECKED DATE].</p>
+<h2 id="how-a-range-is-matched-to-your-parcel">How a range is matched to your parcel</h2>
+<p>Each source gets one of four results.</p>
+<div class="table-scroll c3" tabindex="0" role="region" aria-labelledby="cap-1"><table><caption class="sr" id="cap-1">How a range is matched to your parcel, table</caption>
+<thead>
+<tr>
+<th scope="col">Match</th>
+<th scope="col">When it applies</th>
+<th scope="col">What you see</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Type and size</td>
+<td>A boundary survey at a published size, or up to half an acre</td>
+<td>The published range and a cost per acre range</td>
+</tr>
+<tr>
+<td>Between two sizes</td>
+<td>A boundary survey between two published sizes, up to 100 acres</td>
+<td>The span of both rows, each row listed, and cost per acre</td>
+</tr>
+<tr>
+<td>Type only</td>
+<td>The source gives the survey type but no parcel size</td>
+<td>The range, labeled "size not stated", with no cost per acre</td>
+</tr>
+<tr>
+<td>None</td>
+<td>No published figure for that type or size</td>
+<td>A plain explanation, or "not enough published data yet"</td>
+</tr>
+</tbody>
+</table></div>
+<p>Only one source, HomeGuide, states parcel sizes for a specific survey type, and only for boundary surveys. For every other type, your acreage does not change the figure on screen. We would rather say so than scale a number by guesswork.</p>
+<p>The span is our construction. For 3 acres, it runs from the low end of the 1 acre row to the high end of the 5 acre row: $500 to $3,000. Nobody published that figure for 3 acres.</p>
+<h2 id="why-we-never-average-conflicting-guides">Why we never average conflicting guides</h2>
+<p>HomeGuide puts a boundary survey at $300 to $900 for up to half an acre. Angi gives $1,200 to $5,500 without stating a size. A midpoint between them would describe no property anyone surveyed. Both appear, with names and dates.</p>
+<h2 id="state-and-region">State and region</h2>
+<p>Prices vary by state, region and site. The calculator applies no regional adjustment, because we have no dated source that gives one for a stated survey type. Angi publishes ranges for six states without saying which survey or size they cover, so they do not feed the tool.</p>
+<h2 id="rounding">Rounding</h2>
+<p>Published totals are shown as published.</p>
+<p>Cost per acre is rounded outward, so the range never looks tighter than the inputs. Values under $100 move to the nearest dollar, larger values to the nearest $10. The low end rounds down and the high end rounds up.</p>
+<p>If scope adjustments are ever applied, adjusted totals round outward to the nearest $50. All of this is a site convention, not a surveying rule.</p>
+<h2 id="cost-per-acre">Cost per acre</h2>
+<p>Cost per acre equals the total cost divided by the number of acres. One acre is 43,560 square feet. The figure appears only when the source states a parcel size. Surveyors do not price by the acre alone.</p>
+<h2 id="scope-adjustments">Scope adjustments</h2>
+<p>An adjustment is a dollar range added to the low and high ends: low plus low, high plus high. No percentages are used.</p>
+<p><strong>No adjustments are loaded today.</strong> Terrain, vegetation, access, shape, records, corners, improvements, deliverables, Table A items and timing are listed for your surveyor and leave the ranges unchanged. We plan to add adjustments only from dated, permissioned information.</p>
+<h2 id="worked-examples">Worked examples</h2>
+<p>The figures in these three examples are <strong>made up to show the arithmetic. They are not market prices.</strong></p>
+<p><strong>Example 1: parcel size and cost per acre</strong></p>
+<div class="table-scroll c3" tabindex="0" role="region" aria-labelledby="cap-2"><table><caption class="sr" id="cap-2">Worked examples, table</caption>
+<thead>
+<tr>
+<th scope="col">Step</th>
+<th scope="col">1 acre</th>
+<th scope="col">10 acres</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Example total</td>
+<td>$800 to $1,200</td>
+<td>$2,000 to $3,500</td>
+</tr>
+<tr>
+<td>Low end divided by acres</td>
+<td>$800 ÷ 1 = $800</td>
+<td>$2,000 ÷ 10 = $200</td>
+</tr>
+<tr>
+<td>High end divided by acres</td>
+<td>$1,200 ÷ 1 = $1,200</td>
+<td>$3,500 ÷ 10 = $350</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Example 2: adding scope on a half acre lot</strong></p>
+<div class="table-scroll c3" tabindex="0" role="region" aria-labelledby="cap-3"><table><caption class="sr" id="cap-3">Worked examples, table 2</caption>
+<thead>
+<tr>
+<th scope="col">Step</th>
+<th scope="col">Low</th>
+<th scope="col">High</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Starting range</td>
+<td>$900</td>
+<td>$1,400</td>
+</tr>
+<tr>
+<td>Add corner resetting, $200 to $400</td>
+<td>$1,100</td>
+<td>$1,800</td>
+</tr>
+<tr>
+<td>Add plat recording work, $150 to $300</td>
+<td>$1,250</td>
+<td>$2,100</td>
+</tr>
+<tr>
+<td>Divide by 0.5 for cost per acre</td>
+<td>$2,500</td>
+<td>$4,200</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Example 3: rounding, on 2 acres</strong></p>
+<div class="table-scroll c3" tabindex="0" role="region" aria-labelledby="cap-4"><table><caption class="sr" id="cap-4">Worked examples, table 3</caption>
+<thead>
+<tr>
+<th scope="col">Step</th>
+<th scope="col">Low</th>
+<th scope="col">High</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Starting range</td>
+<td>$1,000</td>
+<td>$2,000</td>
+</tr>
+<tr>
+<td>Add $125 to $275 and $60 to $90</td>
+<td>$1,185</td>
+<td>$2,365</td>
+</tr>
+<tr>
+<td>Round outward to $50</td>
+<td>$1,150</td>
+<td>$2,400</td>
+</tr>
+<tr>
+<td>Per acre, rounded outward</td>
+<td>$570</td>
+<td>$1,200</td>
+</tr>
+</tbody>
+</table></div>
+<p>A real published case, for comparison: 10,890 square feet is 0.25 acre. HomeGuide's $300 to $900 then works out to $1,200 to $3,600 per acre. The calculator shows the same figures.</p>
+<h2 id="comparing-options">Comparing options</h2>
+<p>You can compare up to three survey types or parcel sizes. "Lower published range" appears only when every option has data, each source covers all of them at the same match level, and one option is no higher at either end in any source and lower somewhere. A lower figure is flagged if that survey would not do the job you picked.</p>
+<h2 id="the-job-helper">The job helper</h2>
+<p>Your job suggests a starting type: fence or dispute and buying or selling suggest boundary; building suggests boundary or topographic; a commercial closing suggests ALTA/NSPS; flood rating suggests an elevation certificate; splitting land suggests subdivision. It is a starting point only. A lender, title company, county or licensed surveyor decides what is required.</p>
+<h2 id="checklist-sharing-and-saving">Checklist, sharing and saving</h2>
+<p>The quote checklist is built from your selections and leaves out anything blank. A share link holds your calculator selections and comparison options in the part of the address after the # sign. It leaves out the job, the deadline date and any quote you typed.</p>
+<p>Remember on this device is off unless you tick it. Clear all deletes what was saved. The sample parcel cannot be saved, copied, printed or shared until you change it. See the <a href="/land-survey-cost-calculator-preview/privacy/">privacy policy</a>.</p>
+<h2 id="tools-on-other-pages">Tools on other pages</h2>
+<p>The <a href="/land-survey-cost-calculator-preview/boundary-survey-cost/">boundary survey</a> and <a href="/land-survey-cost-calculator-preview/alta-survey-cost/">ALTA survey</a> estimators use the same data and matching rules as the calculator. The <a href="/land-survey-cost-calculator-preview/cost-per-acre/">cost per acre calculator</a> divides the totals you type, with the same rounding. The <a href="/land-survey-cost-calculator-preview/survey-quote-checklist/">quote checklist builder</a> produces the same message as the calculator. None of them saves or sends your entries.</p>
+<h2 id="what-has-been-tested-and-what-has-not">What has been tested, and what has not</h2>
+<p>The calculator and the four page tools were tested with automated checks in one desktop browser engine, at widths of 320, 375, 768 and 1280 pixels. Calculations, error states, keyboard use, sharing, saving and the no-JavaScript view were covered, and no data was sent while values were entered. One written expectation in the test plan proved wrong and the calculator's rule was kept.</p>
+<p>Not yet tested: real phones, Safari, Firefox, screen readers, a paper printout and loading speed.</p>
+<h2 id="limits">Limits</h2>
+<p>This is general information, not a quote and not surveying, legal or title advice. Only a surveyor licensed in the property's state can perform a land survey, set or certify corners, or seal a plat. Read the <a href="/land-survey-cost-calculator-preview/disclaimer/">disclaimer</a>, and record of changes in the <a href="/land-survey-cost-calculator-preview/changelog/">changelog</a>.</p>
+</main>
+<footer class="site"><div class="wrap">
+<nav aria-label="Guides"><h2>Guides and tools</h2><ul><li><a href="/land-survey-cost-calculator-preview/">Calculator</a></li><li><a href="/land-survey-cost-calculator-preview/boundary-survey-cost/">Boundary cost</a></li><li><a href="/land-survey-cost-calculator-preview/alta-survey-cost/">ALTA cost</a></li><li><a href="/land-survey-cost-calculator-preview/topographic-survey-cost/">Topographic cost</a></li><li><a href="/land-survey-cost-calculator-preview/property-survey-cost/">Property survey cost</a></li><li><a href="/land-survey-cost-calculator-preview/cost-per-acre/">Cost per acre</a></li><li><a href="/land-survey-cost-calculator-preview/types-of-land-surveys/">Survey types</a></li><li><a href="/land-survey-cost-calculator-preview/how-to-hire-a-surveyor/">Hiring</a></li><li><a href="/land-survey-cost-calculator-preview/what-affects-survey-cost/">Cost factors</a></li><li><a href="/land-survey-cost-calculator-preview/survey-quote-checklist/">Quote checklist</a></li></ul></nav>
+<nav aria-label="About this site"><h2>About this site</h2><ul><li><a href="/land-survey-cost-calculator-preview/about/">About</a></li><li><a href="/land-survey-cost-calculator-preview/methodology/">Methodology</a></li><li><a href="/land-survey-cost-calculator-preview/sources/">Sources</a></li><li><a href="/land-survey-cost-calculator-preview/changelog/">Changelog</a></li><li><a href="/land-survey-cost-calculator-preview/contact/">Contact</a></li><li><a href="/land-survey-cost-calculator-preview/privacy/">Privacy</a></li><li><a href="/land-survey-cost-calculator-preview/disclaimer/">Disclaimer</a></li></ul></nav>
+<p><strong>Licensed surveyor disclaimer.</strong> General information only. Not a quote and not surveying, legal or title advice. Only a surveyor licensed in the property's state can perform a land survey, set or certify corners, or seal a plat. This site is not a surveying firm or a licensing body, and it is not ALTA, NSPS or FEMA.</p>
+<p>Written and maintained by Rachel Donovan, author and owner. Not a licensed surveyor.</p>
+</div></footer>
+</body>
+</html>
